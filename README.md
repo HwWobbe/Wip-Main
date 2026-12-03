@@ -15,6 +15,11 @@ As content matures, Author links will be replaced by convenient Reader links.  A
   * Text block creation and Permission Management are likely to be the determining forces.
     * this may be a duplicated item
 
+
+## 2025-12:
+### 2025-12-03:
+added to my gists:  ⁙ = ChatGPT Dot (BotH) · OpenAI, standalone
+
 ## 2025-11:
 Resuming intermittant posts.
 
